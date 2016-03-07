@@ -32,6 +32,11 @@ Remember to use all lower case for the filename: "robots.txt", not "Robots.TXT.
 
 See also:
 
-What program should I use to create /robots.txt?
-How do I use /robots.txt on a virtual host?
-How do I use /robots.txt on a shared host?
+#######Q. What program should I use to create /robots.txt?
+You can use anything that produces a text file.
+
+On Microsoft Windows, use notepad.exe, or wordpad.exe (Save as Text Document), or even Microsoft Word (Save as Plain Text)
+
+On the Macintosh, use TextEdit (Format->Make Plain Text, then Save as Western)
+
+
