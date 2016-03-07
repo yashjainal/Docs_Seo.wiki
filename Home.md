@@ -5,8 +5,7 @@ Ideally, your meta description should contain between 70 and 160 characters (spa
 ####Image Tag:
 your images have alternative text.
 
-######Redirecting requests from a non-preferred domain is important because search engines consider URLs with and without "www" as two different websites.
-link:http://blog.woorank.com/2013/04/setting-a-preferred-domain/
+######Redirecting requests from a non-preferred domain is important because search engines consider URLs with and without "www" as two different websites.  link:http://blog.woorank.com/2013/04/setting-a-preferred-domain/
 
 ######While there's no exact limit to the number of links you should include on a page, best practice is to avoid exceeding 200 links.
 
