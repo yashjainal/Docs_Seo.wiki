@@ -14,6 +14,9 @@ your images have alternative text.
 ######Flash should only be used for specific enhancements. Although Flash content often looks nicer, it cannot be properly indexed by search engines. Avoid full Flash websites to maximize SEO. This advice also applies to AJAX.
 
 ######you should not use ‪underscores (these_are_underscores) in your URLs.
+######your site does not have a 404 Error Page
+####Page Size:
+^) Two of the main reasons for an increase in page size are images and JavaScript files.  ^) Page size affects the speed of your website; try to keep your page size below 300 Kb.  ^) Tip: Use images with a small size and optimize their download with gzip. 
 
 
 
