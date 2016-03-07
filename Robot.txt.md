@@ -13,3 +13,25 @@ There are two important considerations when using /robots.txt:
 
 robots can ignore your /robots.txt. Especially malware robots that scan the web for security vulnerabilities, and email address harvesters used by spammers will pay no attention.
 the /robots.txt file is a publicly available file. Anyone can see what sections of your server you don't want robots to use.
+
+####How to create a /robots.txt file
+
+Where to put it
+
+The short answer: in the top-level directory of your web server.
+
+The longer answer:
+
+When a robot looks for the "/robots.txt" file for URL, it strips the path component from the URL (everything from the first single slash), and puts "/robots.txt" in its place.
+
+For example, for "http://www.example.com/shop/index.html, it will remove the "/shop/index.html", and replace it with "/robots.txt", and will end up with "http://www.example.com/robots.txt".
+
+So, as a web site owner you need to put it in the right place on your web server for that resulting URL to work. Usually that is the same place where you put your web site's main "index.html" welcome page. Where exactly that is, and how to put the file there, depends on your web server software.
+
+Remember to use all lower case for the filename: "robots.txt", not "Robots.TXT.
+
+See also:
+
+What program should I use to create /robots.txt?
+How do I use /robots.txt on a virtual host?
+How do I use /robots.txt on a shared host?
