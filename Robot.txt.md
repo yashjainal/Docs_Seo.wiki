@@ -78,3 +78,21 @@ Disallow: /~joe/junk.html
 Disallow: /~joe/foo.html
 
 Disallow: /~joe/bar.html
+
+
+
+####About the Robots <META> tag
+
+You can use a special HTML <META> tag to tell robots not to index the content of a page, and/or not scan it for links to follow.
+
+For example:
+
+<html>
+
+<head>
+
+<title>...</title>
+
+<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
+
+</head>
