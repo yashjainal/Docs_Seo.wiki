@@ -32,7 +32,7 @@ Remember to use all lower case for the filename: "robots.txt", not "Robots.TXT.
 
 See also:
 
-#######Q. What program should I use to create /robots.txt?
+######Q. What program should I use to create /robots.txt?
 You can use anything that produces a text file.
 
 On Microsoft Windows, use notepad.exe, or wordpad.exe (Save as Text Document), or even Microsoft Word (Save as Plain Text)
