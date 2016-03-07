@@ -65,6 +65,7 @@ User-agent: *
 Disallow: /
 ######To exclude all files except one
 This is currently a bit awkward, as there is no "Allow" field. The easy way is to put all files to be disallowed into a separate directory, say "stuff", and leave the one file in the level above this directory:
+
 User-agent: *
 
 Disallow: /~joe/stuff/
