@@ -25,3 +25,36 @@ e)Analyze search data to see how many people find you
 f)Receive alerts about problems
 
 g)Check who links to you
+
+####XML Sitemaps
+XML sitemaps are the preferred option for detailing your website and contain more detail to inform the search engines about the structure of your website.
+
+The core elements of an XML Sitemap are :
+
+a)Web page address
+
+b)Last modified date
+
+c)Update frequency
+
+d)Relative priority within your site
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<url> 
+
+     <loc>http://www.example.com/</loc> 
+
+     <lastmod>2005-01-01</lastmod> 
+
+      <changefreq>monthly</changefreq> 
+
+      <priority>0.8</priority> 
+
+</url> 
+
+</urlset>
+
+XML Sitemaps can also be extended to include details about media content in your pages such as images.
