@@ -1,4 +1,5 @@
 link: https://developers.google.com/structured-data/
+
 "Structured data markup" is a standard way to annotate your content so machines can understand it. When your web pages include structured data markup, Google (and other search engines) can use that data to index your content better, present it more prominently in search results, and surface it in new experiences like voice answers, maps, and Google Now.
 
 Structured data markup makes your content eligible for two kinds of Google features:
