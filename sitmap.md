@@ -9,7 +9,7 @@ As well as the list of pages you can advise search engines on when the page was 
 
 They can also contain information about media within your website such as images.
 
-Why get a sitemap?
+####Why get a sitemap?
 Sitemaps help you improve your search engine coverage and ranking. If you verify ownership of your website with search engines such as Google and Bing, you can access a wealth of information about how Google sees your website and how visitors are finding you.
 
 a)Maximise your search engine coverage and ranking.
